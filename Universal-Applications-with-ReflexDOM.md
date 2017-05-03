@@ -2,7 +2,7 @@ Doesn't work, as reflex-dom replaces the entire DOM; thus, it doesn't read the e
 
 Code used to this:
 
-```
+```javascript
 <!DOCTYPE html>
 <html>
   <head>
